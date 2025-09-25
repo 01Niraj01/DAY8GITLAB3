@@ -25,6 +25,14 @@ Features
 •	Reminders(Health Suggestions, reminders for drinking water)
 •	Adding AI Suggestions
 
+Risks of Dietfy
+•	Low User Engagement
+•	Data Accuracy
+•	Privacy & Security
+•	Unhealthy Habits
+•	Competition
+•	Technical Issues
+•	Sustainability
 
 Time line 
 
